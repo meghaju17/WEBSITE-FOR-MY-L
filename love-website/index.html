@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Love Niru ❤️</title>
+  <link rel="stylesheet" href="style.css" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Lato:wght@300;400;700&family=Dancing+Script:wght@400;700&display=swap"
+    rel="stylesheet" />
+</head>
+
+<body>
+
+  <!-- ===================== LOADING SCREEN ===================== -->
+  <div id="loading-screen">
+    <div class="loading-content">
+      <div class="loading-hearts">
+        <span>💕</span><span>❤️</span><span>💕</span>
+      </div>
+      <p class="loading-text" id="loading-typewriter"></p>
+      <div class="loading-bar">
+        <div class="loading-progress"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===================== FLOATING HEARTS ===================== -->
+  <!-- ===================== MUSIC PLAYER ===================== -->
+  <!-- ===================== MUSIC PLAYER ===================== -->
+  <div id="music-player">
+    <button id="music-btn" title="Play/Pause Music">🎵</button>
+
+    <audio id="bg-music" autoplay loop>
+      <source src="Music/Oh Sita Hey Rama.mp3" type="audio/mpeg">
+      Your browser does not support the audio element.
+    </audio>
+  </div>
+
+  <!-- ===================== DARK MODE TOGGLE ===================== -->
+  <button id="theme-toggle" title="Toggle Dark/Light Mode">🌙</button>
+
+  <!-- ===================== NAV ===================== -->
+  <nav id="main-nav">
+    <div class="nav-logo">❤️ Our Story</div>
+    <ul>
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About Me</a></li>
+      <li><a href="#memories">Memories</a></li>
+      <li><a href="#timeline">Timeline</a></li>
+      <li><a href="#letter">Letter</a></li>
+      <li><a href="#games">Games</a></li>
+      <li><a href="#reasons">Reasons</a></li>
+      <li><a href="#countdown">Countdown</a></li>
+    </ul>
+    <button id="nav-hamburger">☰</button>
+  </nav>
+  <div id="nav-mobile-menu">
+    <a href="#home">Home</a>
+    <a href="#about">About Me</a>
+    <a href="#memories">Memories</a>
+    <a href="#timeline">Timeline</a>
+    <a href="#letter">Letter</a>
+    <a href="#games">Games</a>
+    <a href="#reasons">Reasons</a>
+    <a href="#countdown">Countdown</a>
+  </div>
+
+  <!-- ===================== HERO / HOME ===================== -->
+  <section id="home" class="hero-section">
+    <div class="hero-content">
+      <div class="hero-tagline">A little surprise something made with </div>
+      <h1 class="hero-title">
+        <span class="hero-heart">Love❤️</span>
+        <span id="hero-typewriter"></span>
+      </h1>
+      <p class="hero-subtitle">Just for you, my love 🌸</p>
+      <button id="surprise-btn" class="cta-btn pulse-btn">
+        ❤️ Click Here My Ram ❤️
+      </button>
+    </div>
+    <div id="confetti-container"></div>
+    <div id="surprise-overlay" class="hidden">
+      <div class="surprise-box">
+        <div class="surprise-hearts">💕 💖 💗 💓 💞 💝</div>
+        <h2>Surprise! 🎉</h2>
+        <p>You are the most special person in my entire universe. This whole page is made just for you — with every bit
+          of love I have. 💕</p>
+        <button id="close-surprise" class="cta-btn">Aww, thank you! 💖</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== SECTION 1: ABOUT ME ===================== -->
+  <section id="about" class="section">
+    <h2 class="section-title">About Me 💫</h2>
+    <p class="section-subtitle">Let's see how well you know me!</p>
+    <div class="quiz-grid" id="quiz-container">
+      <!-- Populated by JS -->
+    </div>
+  </section>
+
+  <!-- ===================== SECTION 2: MEMORIES ===================== -->
+  <section id="memories" class="section alt-bg">
+    <h2 class="section-title">Our Memories 📸</h2>
+    <p class="section-subtitle">Every picture holds a thousand words of love</p>
+
+    <div class="carousel-wrapper">
+
+      <!-- Left Arrow -->
+      <button class="carousel-btn left-btn" id="prev-btn">‹</button>
+
+      <!-- Images -->
+      <div class="carousel-track-container">
+        <div class="carousel-track" id="carousel-track">
+
+          <div class="carousel-slide">
+            <img src="images/yearly.jpeg" alt="Memory 1">
+            <p>Our beautiful beginning ❤️</p>
+          </div>
+
+          <div class="carousel-slide">
+            <img src="images/birthday.jpeg" alt="Memory 2" style="height: max-content;">
+            <p>Every smile with you is special ✨</p>
+          </div>
+
+          <div class="carousel-slide">
+            <img src="images/first moveyamini.jpeg" alt="Memory 3">
+            <p>Creating memories together 💕</p>
+          </div>
+
+          <div class="carousel-slide">
+            <img src="images/cutepie.jpeg" alt="Memory 4">
+            <p>Forever starts with us 🌸</p>
+          </div>
+
+          <div class="carousel-slide">
+            <img src="images/trend.jpeg" alt="Memory 5">
+            <p>My favorite place is beside you ❤️</p>
+          </div>
+
+          <div class="carousel-slide">
+            <img src="images/birthday.jpeg" alt="Memory 6">
+            <p>You make every moment magical ✨</p>
+          </div>
+
+          <div class="carousel-slide">
+            <img src="images/handsome.jpeg" alt="Memory 7">
+            <p>Love grows with every memory 💖</p>
+          </div>
+
+          <div class="carousel-slide">
+            <img src="images/first movie image 2.jpeg" alt="Memory 8">
+            <p>My happiest moments are with you 🌷</p>
+          </div>
+
+          <div class="carousel-slide">
+            <img src="images/afterbuybike firsttemple.jpeg" alt="Memory 9">
+            <p>A thousand memories, one love ❤️</p>
+          </div>
+
+          <div class="carousel-slide">
+            <img src="images/Birthday final.jpeg" alt="Memory 10">
+            <p>Every picture tells our story 💞</p>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- Right Arrow -->
+      <button class="carousel-btn right-btn" id="next-btn">›</button>
+
+    </div>
+
+    <!-- Dots -->
+    <div class="carousel-dots" id="carousel-dots"></div>
+
+  </section>
+
+  <!-- ===================== SECTION 3: TIMELINE ===================== -->
+  <section id="timeline" class="section">
+    <h2 class="section-title">Our Story 🌟</h2>
+    <p class="section-subtitle">Every chapter of us</p>
+    <div class="timeline-container" id="timeline-container">
+      <!-- 
+      📅 EDIT YOUR DATES & MEMORIES below in script.js under the timelineData array
+    -->
+    </div>
+  </section>
+
+  <!-- ===================== SECTION 4: LOVE LETTER ===================== -->
+  <section id="letter" class="section alt-bg">
+    <h2 class="section-title">A Letter For You 💌</h2>
+    <p class="section-subtitle">Words straight from my heart</p>
+    <div class="envelope-wrapper">
+      <div class="envelope" id="envelope">
+        <div class="envelope-flap"></div>
+        <div class="envelope-body">
+          <div class="envelope-heart">💌</div>
+          <p class="envelope-hint">Click to open</p>
+        </div>
+      </div>
+      <div class="letter-content hidden" id="letter-content">
+        <div class="letter-paper">
+          <div class="letter-rose">🌹</div>
+          <h3>My Love Niru ❤️,</h3>
+          <!-- ✍️ EDIT YOUR LOVE LETTER BELOW -->
+          <p>Thank you for being the most beautiful part of my life. Every smile, every memory, and every moment with
+            you means the world to me. You make my days brighter and my heart happier.</p>
+          <p>No matter what happens, I promise to stand beside you, support you, and cherish every moment we share
+            together.</p>
+          <p>You are my happiness, my peace, and my favorite person. I feel lucky to have you in my life, and I hope we
+            create countless beautiful memories together.</p>
+          <p class="letter-sign">Forever Yours ❤️</p>
+          <!-- ✍️ CHANGE "Your Name" to your actual name -->
+          <p class="letter-author">Meghu💕</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== SECTION 5: GAMES ===================== -->
+  <section id="games" class="section">
+    <h2 class="section-title">Fun Games 🎮</h2>
+    <p class="section-subtitle">Let's play together!</p>
+    <div class="games-tabs">
+      <button class="game-tab active" data-game="quiz">🧠 Quiz</button>
+      <button class="game-tab" data-game="spin">🎡 Spin Wheel</button>
+      <button class="game-tab" data-game="memory">🃏 Memory</button>
+    </div>
+    <!-- QUIZ GAME -->
+    <div class="game-panel active" id="game-quiz">
+      <div id="quiz-game-container">
+        <div id="quiz-question-box">
+          <h3 id="quiz-q"></h3>
+          <div id="quiz-options"></div>
+          <div id="quiz-result"></div>
+        </div>
+        <div class="quiz-controls">
+          <button class="cta-btn" id="quiz-next-btn">Next Question →</button>
+          <p id="quiz-score-display"></p>
+        </div>
+      </div>
+    </div>
+    <!-- SPIN WHEEL -->
+    <div class="game-panel" id="game-spin">
+      <div class="spin-wrapper">
+        <div class="wheel-container">
+          <canvas id="spin-wheel" width="300" height="300"></canvas>
+          <div class="wheel-pointer">▼</div>
+        </div>
+        <button class="cta-btn" id="spin-btn">🎡 Spin!</button>
+        <div id="spin-result"></div>
+      </div>
+    </div>
+    <!-- MEMORY GAME -->
+    <div class="game-panel" id="game-memory">
+      <p class="game-info">Match all the pairs! 🎴</p>
+      <div id="memory-board"></div>
+      <button class="cta-btn" id="memory-reset">🔄 Restart</button>
+      <p id="memory-moves"></p>
+    </div>
+  </section>
+
+  <!-- ===================== SECTION 6: REASONS ===================== -->
+  <section id="reasons" class="section alt-bg">
+    <h2 class="section-title">50 Reasons I Love You 💝</h2>
+    <p class="section-subtitle">Click each card to reveal ✨</p>
+    <div class="reasons-grid" id="reasons-grid">
+      <!-- Populated by JS -->
+    </div>
+  </section>
+
+  <!-- ===================== SECTION 7: COUNTDOWN ===================== -->
+  <section id="countdown" class="section">
+    <h2 class="section-title">Our Forever Journey ⏳❤️</h2>
+    <p class="section-subtitle">
+      Since February 9, 2023 • 7:39 PM, every second with you has been my favorite memory ✨
+    </p>
+
+    <div class="countdown-grid">
+      <div class="countdown-card together-card">
+        <h3>Days Since We Fell In Love 💑</h3>
+        <div class="together-counter" id="days-together">0</div>
+        <p>days of laughter, memories, and endless love ❤️</p>
+      </div>
+
+      <div class="countdown-card next-date-card">
+        <h3>Countdown to Our Next Special Moment 🎉</h3>
+
+        <!-- Change this date in JavaScript to your next anniversary or special day -->
+        <p class="next-date-label" id="next-date-label">
+          Waiting for another beautiful memory together 💕
+        </p>
+
+        <div class="countdown-display">
+          <div class="time-block">
+            <span id="cd-days">00</span>
+            <label>Days</label>
+          </div>
+
+          <div class="time-sep">:</div>
+
+          <div class="time-block">
+            <span id="cd-hours">00</span>
+            <label>Hours</label>
+          </div>
+
+          <div class="time-sep">:</div>
+
+          <div class="time-block">
+            <span id="cd-minutes">00</span>
+            <label>Mins</label>
+          </div>
+
+          <div class="time-sep">:</div>
+
+          <div class="time-block">
+            <span id="cd-seconds">00</span>
+            <label>Secs</label>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== FINAL SURPRISE ===================== -->
+  <section id="final" class="section final-section">
+    <h2 class="section-title" style="color:#fff;">Forever & Always 🌹</h2>
+    <p class="section-subtitle" style="color:rgba(255,255,255,0.85);">This is how much I love you...</p>
+    <button id="final-btn" class="cta-btn final-btn">I Love You Forever ❤️</button>
+    <div id="fireworks-container"></div>
+  </section>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer>
+    <p>Made with ❤️ just for you · Always & Forever 💕</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
